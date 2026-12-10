@@ -17,7 +17,7 @@
     "lint": "eslint 'apps/**/*.ts' 'libs/**/*.ts'"
   },
   "devDependencies": {
-    "turbo": "^2.11.13",
+    "turbo": "^2.11.14",
     "typescript": "^7.0.2",
     "@tsconfig/recommended": "^1.0.14",
     "@eslint/eslintrc": "^3.3.7",
