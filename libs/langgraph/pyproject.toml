@@ -59,7 +59,7 @@ test = [
     "langgraph-checkpoint-postgres",
     "langgraph-sdk",
     "psycopg[binary]",
-    "uvloop==0.23.0",
+    "uvloop==0.24.0",
     "pyperf",
     "py-spy",
     "pycryptodome",
